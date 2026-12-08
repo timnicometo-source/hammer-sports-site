@@ -1,5 +1,28 @@
 [
   {
+  "id": "ymca-of-the-north-futsal-rules-4",
+  "title": "YMCA of the North Futsal Rules 4",
+  "description": "",
+  "document": "/assets/docs/rules/YMCA-of-the-North-Futsal-Rules.pdf",
+  "originalDocument": "",
+  "originalFilename": "YMCA-of-the-North-Futsal-Rules.pdf",
+  "futureLocalPath": "/assets/docs/rules/YMCA-of-the-North-Futsal-Rules.pdf",
+  "sport": [],
+  "city": [],
+  "demographic": [
+    "Youth"
+  ],
+  "gender": [
+    "Both",
+    "Female",
+    "Male"
+  ],
+  "filename": "",
+  "status": "PUBLISHED",
+  "dateAdded": "2026-12-08"
+},
+  
+  {
   "id": "2026-2027-blaine-centennial-adult-basketball-league",
   "title": "2026 - 2027 Blaine/Centennial Adult Basketball League",
   "description": "",
